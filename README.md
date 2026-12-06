@@ -429,3 +429,12 @@ This structure helps support ongoing Unsloth development while keeping the proje
 - The Pytorch and [Torch AO](https://github.com/unslothai/unsloth/pull/3391) team for their contributions
 - NVIDIA for their [NeMo DataDesigner](https://github.com/NVIDIA-NeMo/DataDesigner) library and their contributions
 - And of course for every single person who has contributed or has used Unsloth!
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [unslothai/unsloth](https://github.com/unslothai/unsloth), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: Apache License 2.0 (mantida sem alterações).
+
+**Fonte original:** https://github.com/unslothai/unsloth
